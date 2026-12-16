@@ -1,2 +1,2 @@
 # ATM
-simple ATM simmulator but there is no limit 
+ATM simmulator made using C++ its pretty simple the main idea is that it prints the least ammount of bank notes for every withdrawl it works by checking if the ammount is more than or equal an existing bank note this was actually a project on cisco networking academy at the array learning part but i decided to upload it anyway i find it pretty cool and you can withdraw unlimited money(non existent money :/ ) so yay 
